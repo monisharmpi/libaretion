@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Interviews | Liberation War Archive</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <script
+        type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Liberation War Archive", "description": "Interview collection with biographical details, testimony summaries and media playback controls."}</script>
+</head>
+
+<body class="min-vh-100 d-flex flex-column">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top border-bottom border-danger border-3">
+        <div class="container"><a class="navbar-brand fw-bold" href="index.html">Liberation War Archive</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="documents.html">Documents</a></li>
+                    <li class="nav-item"><a class="nav-link" href="interviews.html">Interviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Photographs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contribute / Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="bg-dark text-white py-5">
+            <div class="container">
+                <h1>Interviews & Testimonies</h1>
+                <p class="lead mb-0">Personal memories and testimony help preserve the human history of 1971.</p>
+            </div>
+        </section>
+        <section class="container py-5">
+            <div class="alert alert-warning"><strong>Media note:</strong> The player controls below are ready for
+                authorized recordings. Add the relevant MP3 or MP4 files to the media folder and update each source
+                path. No testimony is invented or presented as a real interview in this practice project.</div>
+            <h2 class="mb-4">Interview Collection</h2>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card h-100">
+                        <div class="card-body"><span class="badge text-bg-danger">Sample collection entry</span>
+                            <h3 class="h5 mt-2">Oral History Interview 01</h3>
+                            <p><strong>Interviewee:</strong> Add verified interviewee name</p>
+                            <p><strong>Biography:</strong> Add a short, consent-approved biography, including relevant
+                                role or personal connection to the events.</p>
+                            <p><strong>Testimony summary:</strong> Summarize the interview accurately, identify the
+                                interviewer and recording date, and link to a transcript where available.</p><label
+                                class="form-label fw-semibold" for="audio1">Audio recording</label><audio id="audio1"
+                                class="w-100" controls preload="none">
+                                <source src="media/interview-01.mp3" type="audio/mpeg">Your browser does not support
+                                audio playback.
+                            </audio>
+                            <p class="small text-secondary mb-0">Add authorized file: media/interview-01.mp3</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card h-100">
+                        <div class="card-body"><span class="badge text-bg-danger">Sample collection entry</span>
+                            <h3 class="h5 mt-2">Oral History Interview 02</h3>
+                            <p><strong>Interviewee:</strong> Add verified interviewee name</p>
+                            <p><strong>Biography:</strong> Include relevant background, the interviewee's connection to
+                                the period and consent details.</p>
+                            <p><strong>Testimony summary:</strong> Provide a factual summary of the testimony and
+                                identify any transcript or related archival material.</p><label
+                                class="form-label fw-semibold" for="video1">Video recording</label><video id="video1"
+                                class="w-100 rounded" controls preload="none">
+                                <source src="media/interview-02.mp4" type="video/mp4">Your browser does not support
+                                video playback.
+                            </video>
+                            <p class="small text-secondary mb-0">Add authorized file: media/interview-02.mp4</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-light py-5">
+            <div class="container">
+                <h2>Interview Record Checklist</h2>
+                <div class="row g-3 mt-1">
+                    <div class="col-md-4">
+                        <div class="bg-white rounded p-3 h-100">
+                            <h3 class="h6">Identity & Biography</h3>
+                            <p class="mb-0">Verify the interviewee's preferred name and biographical information.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="bg-white rounded p-3 h-100">
+                            <h3 class="h6">Recording Details</h3>
+                            <p class="mb-0">Record interview date, interviewer, language, duration and file format.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="bg-white rounded p-3 h-100">
+                            <h3 class="h6">Consent & Access</h3>
+                            <p class="mb-0">Document permission, usage restrictions and any privacy requirements.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container text-center">
+            <p class="fw-semibold mb-1">Liberation War Archive</p>
+            <p class="small mb-1">Preserving history, memories and testimony of Bangladesh's Liberation War.</p>
+            <p class="small mb-0">© <span id="currentYear"></span> Liberation War Archive · <span
+                    id="liveDateTime"></span></p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
